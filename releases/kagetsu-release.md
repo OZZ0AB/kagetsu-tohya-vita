@@ -1,5 +1,9 @@
 # Kagetsu Tohya Vita Release
 
+## Audio update
+
+The 01.02 runtime initializes Vita SDL_mixer format loaders explicitly, fixes looping for loose CD tracks, always uses the Vita `CD/trackXX` files, and falls back to chunk playback when streamed music cannot be opened. Missing or unsupported sound files are reported in the startup log.
+
 A native PS Vita port built with VitaSDK and ONScripter-JH. It reads compatible English PC NScripter files directly; no script conversion, VNDS player, Windows executable, or emulator is required.
 
 ## Included
@@ -21,7 +25,7 @@ A native PS Vita port built with VitaSDK and ONScripter-JH. It reads compatible 
 
 Use the active `nscript.dat` from the English PC folder. Copy files directly into `game/`, without another nested `Game/` folder. The supplied edition has tracks `track02.ogg` through `track18.ogg`.
 
-Existing test data and saves use the same paths. The title ID is `KAGET0001`, internal app version `01.01`. Saves are in `ux0:data/kagetsu_tohya/save/`.
+Existing test data and saves use the same paths. The title ID is `KAGET0001`, internal app version `01.02`. Saves are in `ux0:data/kagetsu_tohya/save/`.
 
 ## Release files
 

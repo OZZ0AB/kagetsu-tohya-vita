@@ -30,7 +30,7 @@ ux0:data/kagetsu_tohya/game/
 
 Use the supplied active `nscript.dat`; the alternate `nscriptoriginal.dat` is not selected by the runtime. Keep the font and all CD tracks from this game's folder. The Windows EXE, DLL, and `ons.cfg` are unnecessary. Copy files directly into `game/`, without an extra nested `Game/` folder.
 
-The title ID is `KAGET0001`, internal version `01.01`. The release updates the `01.00` test build under the same title ID and uses the same game and save folders. Saves and progress files are created in `ux0:data/kagetsu_tohya/save/`. The original Tsukihime and Plus Disc ports have their own application IDs and folders. Importing PC saves has not been tested. The game's internal slot 21 is retained for its day/progress system, in addition to twenty visible save slots.
+The title ID is `KAGET0001`, internal version `01.02`. The release updates the `01.00` test build under the same title ID and uses the same game and save folders. Saves and progress files are created in `ux0:data/kagetsu_tohya/save/`. The original Tsukihime and Plus Disc ports have their own application IDs and folders. Importing PC saves has not been tested. The game's internal slot 21 is retained for its day/progress system, in addition to twenty visible save slots.
 
 ## Controls and features
 
@@ -57,7 +57,7 @@ Check the first-run notices and title screen, start a story, confirm music and s
 
 The project owner tested the first build on a Vita and reported no issues. The public release uses the same runtime code with the release name and a higher internal version for installation over the test build. A complete playthrough has not been performed.
 
-The native VPK build, production script/archive reader checks, four-size layout/pagination checks, and shared save checks passed on the build computer. The reader check covers 23,243 English dialogue lines, all 1,194 archive entries including seven compressed resources, startup images, the font, and seventeen OGG tracks. These checks do not execute every branch or replace a complete hardware playthrough.
+The native VPK build, production script/archive reader checks, four-size layout/pagination checks, and shared save checks passed on the build computer. The reader check covers 23,243 English dialogue lines, all 1,194 archive entries including seven compressed resources, startup images, the font, and seventeen OGG tracks. The audio update still needs confirmation on Vita hardware. These checks do not execute every branch or replace a complete hardware playthrough.
 
 If startup stops, record the error shown on screen. The main log is `ux0:data/kagetsu_tohya/startup.log`, with fallback `ux0:data/kagetsu_tohya-startup.log`. If a scene has a problem, record the scene, action, selected text size, and whether it also happens at the original size.
 

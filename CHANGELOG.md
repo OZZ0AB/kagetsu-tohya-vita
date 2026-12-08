@@ -1,5 +1,13 @@
 # Changelog
 
+## Kagetsu Tohya Audio Fix - 2026-12-08
+
+- Initialize SDL_mixer's OGG, MP3, FLAC, and Opus loaders explicitly on Vita.
+- Make CD-track playback use the command's loop flag and always use loose Vita track files.
+- Fall back from streamed music to chunk playback when a Vita decoder cannot stream a track.
+- Report missing or unsupported sound files in the startup log.
+- Keep the public VPK filename as `KagetsuTohyaVita-Release.vpk`; update the internal app version to 01.02.
+
 ## Kagetsu Tohya Release - 2026-11-08
 
 - Publish the tested runtime as `KagetsuTohyaVita-Release.vpk`, with title ID `KAGET0001` and internal version `01.01` for updating the test bubble.
